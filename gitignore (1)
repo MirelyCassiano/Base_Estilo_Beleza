@@ -1,0 +1,17 @@
+# Ignorar arquivos temporários do sistema
+*.log
+*.tmp
+*.bak
+
+# Ignorar arquivos do editor (VSCode, etc.)
+.vscode/
+.idea/
+
+# Ignorar arquivos de banco de dados exportados
+*.sql~
+*.db
+*.sqlite
+
+# Ignorar arquivos do sistema operacional
+.DS_Store
+Thumbs.db
